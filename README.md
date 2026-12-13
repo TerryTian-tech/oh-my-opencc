@@ -16,14 +16,14 @@ OpenCC 提供了强大的繁简转换核心，而**简繁通转换大师**在 Op
 与原版 OpenCC 相比，**简繁通转换大师**主要提供：
 
 1. **图形界面（GUI）**：原版 OpenCC 是命令行工具，**简繁通转换大师**为 OpenCC 的绝大部分功能提供UI界面，便易操作。
-2. **多格式文件转换**：原版 OpenCC 主要面向 UTF-8 编码的 TXT 文件，**简繁通转换大师**支持 Word 文档（DOCX）、文本文件（TXT、MD）、电子书（EPUB）和字幕文件（SRT、ASS/SSA、LRC）的转换。此外，还有限支持 PDF 文件的转换。
+2. **多格式文件转换**：原版 OpenCC 主要面向 UTF-8 编码的 TXT 文件，**简繁通转换大师**支持 Word 文档（DOCX）、Excel文件、Html文件、文本文件（TXT、MD）、电子书（EPUB）和字幕文件（SRT、ASS/SSA、LRC）的转换。此外，还有限支持 PDF 文件的转换。
 3. **结巴分词模式增强**：在原版 OpenCC 提供结巴分词功能的基础上，针对不同转换模式，定制结巴分词词库，区分现代汉语、古代汉语分词词典，提高复杂文本的转换准确度。
 4. **《通用规范汉字表》繁体转换词典**：支持将简体和不同标准的繁体转换为《通用规范汉字表》附件1标准的繁体。
 
 |  对比项  | 原版 OpenCC | 简繁通转换大师 |
 |----------|-------------|--------------|
 | 使用方式 | 命令行 | 图形界面 GUI，支持批量转换、进度显示、转换日志 |
-| 输入格式 | 主要支持 UTF-8 编码的 TXT | DOCX、TXT、MD、EPUB、SRT、ASS/SSA、LRC，有限支持 PDF 转换 |
+| 输入格式 | 主要支持 UTF-8 编码的 TXT | DOCX、TXT、MD、EPUB、SRT、ASS/SSA、LRC、Html、Excel/CSV，有限支持 PDF 转换 |
 | 编码处理 | 主要依赖 UTF-8 | 自动检测编码，并提供用户强制编码选项 |
 | 分词增强 | 需自行处理或配置 | 结巴分词预处理，支持现代汉语、古代汉语分词词典，并针对不同模式定制 |
 | 格式保留 | 纯文本转换 | 保留 DOCX 文档原有格式、字幕时间码/样式保留、PDF 版式按原样重建 |
@@ -214,10 +214,10 @@ OpenCC-DocxConverter/
 | [Chardet](https://github.com/chardet/chardet) | 7.7.0 | 字符编码检测库 |
 | [Certifi](https://pypi.org/project/certifi/) | 2026.11.20 | Mozilla 根证书库 |
 | [Beautifulsoup4](https://pypi.org/project/beautifulsoup4/) | 4.15.0 | HTML 和 XML 文档解析库 |
-| [lxml](https://github.com/lxml/lxml) | 6.1.3 | 大型文档和 XML 处理库 |
+| [lxml](https://github.com/lxml/lxml) | 6.2.1 | 大型文档和 XML 处理库 |
 | [pdf-oxide](https://pypi.org/project/pdf-oxide/) | 0.3.78 | PDF 文件解析与重建库 |
 | [Pillow](https://python-pillow.github.io/) | 13.0.0 | 图像处理库，用于 PDF 扫描页栅格化保留 |
-| [OpenCC-Traditional Chinese to Traditional Chinese (The Chinese Government Standard)](https://github.com/TerryTian-tech/OpenCC-Traditional-Chinese-characters-according-to-Chinese-government-standards) | 1.5.0 | 《通用规范汉字表》标准转换词典 |
+| [OpenCC-Traditional Chinese to Traditional Chinese (The Chinese Government Standard)](https://github.com/TerryTian-tech/OpenCC-Traditional-Chinese-characters-according-to-Chinese-government-standards) | 1.5.2 | 《通用规范汉字表》标准转换词典 |
 
 ## 隐私与安全
 
